@@ -1,0 +1,6 @@
+{
+  "name": "TOEIC Mentor",
+  "description": "แอปฝึกทำข้อสอบ TOEIC ที่ดีที่สุดพร้อมเฉลยแบบละเอียด ระบบวิเคราะห์จุดอ่อน แดชบอร์ดสถิติ และการปรับความยากง่ายแบบอัจฉริยะ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
